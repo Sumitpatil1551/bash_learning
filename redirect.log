@@ -1,0 +1,11 @@
+
+Pinging www.google.com [2001:4860:482a:7700::] with 32 bytes of data:
+Reply from 2001:4860:482a:7700::: time=11ms 
+Reply from 2001:4860:482a:7700::: time=11ms 
+Reply from 2001:4860:482a:7700::: time=56ms 
+Reply from 2001:4860:482a:7700::: time=15ms 
+
+Ping statistics for 2001:4860:482a:7700:::
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 11ms, Maximum = 56ms, Average = 23ms

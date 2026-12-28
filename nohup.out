@@ -1,0 +1,22 @@
+Hello, Raju!
+Hello, Sumit!
+Hello, Ankit!
+Number: 1
+Number: 2
+Number: 3
+Number: 4
+Number: 5
+./15_for_loop.sh: line 22: read: 0: read error: Bad file descriptor
+Iteration: 0
+Hello, Raju!
+Hello, Sumit!
+Hello, Ankit!
+Number: 1
+Number: 2
+Number: 3
+Number: 4
+Number: 5
+./15_for_loop.sh: line 22: read: 0: read error: Bad file descriptor
+Iteration: 0
+Hello World 
+Hello World 
